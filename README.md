@@ -40,7 +40,7 @@ After completing the sketch and checking all the required dimensions, the Finish
 7. Converting the Sketch into a 3D Model Using Extrude
 
 After finalizing the sketch, the Extrude option is selected from the modelling toolbar. The required sketch or profile is selected for the extrusion operation. A suitable extrusion distance is entered to provide the required depth to the selected profile. This operation converts the two-dimensional sketch into a three-dimensional solid model by extending the profile along a particular direction. Once the required value is entered and accepted, the 3D feature is created.
-<img width="320" height="450" alt="Screenshot 2026-11-30 102755" src="https://github.com/user-attachments/assets/9647d002-d782-4da4-8a88-afcca1091e98" />
+<img width="250" height="330" alt="Screenshot 2026-11-30 102755" src="https://github.com/user-attachments/assets/9647d002-d782-4da4-8a88-afcca1091e98" />
 
 8. Converting the 2D Sketch into a 3D Model Using Revolve
 

@@ -27,7 +27,7 @@ The given 2D sketch is created using the different sketching features available 
 4. Modifying the Sketch Using Editing Features
 
 After creating the basic sketch, the modifying features are used to make the necessary changes and corrections. Tools such as cut, trim, mirror and move are used wherever required. These tools help in removing unwanted portions, adjusting the positions of objects and creating symmetrical parts of the drawing. The modifying features help in improving the accuracy and overall appearance of the completed sketch.
-<img width="263" height="410" alt="Screenshot 2026-11-30 120039" src="https://github.com/user-attachments/assets/d4171161-a9a0-411d-be4e-f0a060bcb24b" />
+<img width="183" height="380" alt="Screenshot 2026-11-30 120039" src="https://github.com/user-attachments/assets/d4171161-a9a0-411d-be4e-f0a060bcb24b" />
 
 5. Measuring the Dimensions Using the Inspect Feature
 
@@ -40,7 +40,7 @@ After completing the sketch and checking all the required dimensions, the Finish
 7. Converting the Sketch into a 3D Model Using Extrude
 
 After finalizing the sketch, the Extrude option is selected from the modelling toolbar. The required sketch or profile is selected for the extrusion operation. A suitable extrusion distance is entered to provide the required depth to the selected profile. This operation converts the two-dimensional sketch into a three-dimensional solid model by extending the profile along a particular direction. Once the required value is entered and accepted, the 3D feature is created.
-<img width="640" height="750" alt="Screenshot 2026-11-30 102755" src="https://github.com/user-attachments/assets/9647d002-d782-4da4-8a88-afcca1091e98" />
+<img width="320" height="450" alt="Screenshot 2026-11-30 102755" src="https://github.com/user-attachments/assets/9647d002-d782-4da4-8a88-afcca1091e98" />
 
 8. Converting the 2D Sketch into a 3D Model Using Revolve
 
